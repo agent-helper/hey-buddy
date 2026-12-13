@@ -1,0 +1,11 @@
+# Editor-only compatibility with the ESP32-S3 GCC toolchain.
+# Real firmware builds continue to use the flags in platformio.ini.
+CompileFlags:
+  Remove:
+    - -mfix-esp32-psram-cache-issue
+    - -mlongcalls
+    - -fstrict-volatile-bitfields
+    - -fno-tree-switch-conversion
+  Add:
+    - -D__XTENSA__
+    - --target=xtensa-esp32s3-elf

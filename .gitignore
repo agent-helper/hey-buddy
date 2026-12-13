@@ -1,0 +1,21 @@
+.venv/
+.platformio/
+.pio/
+.DS_Store
+compile_commands.json
+.cache/
+__pycache__/
+
+# Local credentials and device diagnostics
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.log
+*.pcap
+*.pcapng
+
+# Private planning notes
+/.local-notes/
